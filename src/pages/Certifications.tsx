@@ -18,7 +18,7 @@ const certifications = [
     year: "2026",
     level: "Expert",
     description: "Licensed Penetration Tester Master - Score more than 90% marks at CPENT EXAM.",
-    verifyUrl: "https://drive.google.com/file/d/1NYKKx9B2uKdYiVXzFzIs7IzSlVxJZsoX/view?usp=sharing",
+    verifyUrl: "https://drive.google.com/file/d/1BG3rXnHPpGl07sbvEOP3Ha48PxosrYTT/view?usp=sharing",
   },
   {
     name: "Certified Red Team Specialist",
