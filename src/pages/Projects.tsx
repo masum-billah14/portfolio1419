@@ -13,7 +13,7 @@ interface Project {
   features: string[];
   technologies: string[];
   github: string;
-  credit?: { name: string; url: string };
+  originalUrl?: string;
 }
 
 const projects: Project[] = [
@@ -103,7 +103,7 @@ const projects: Project[] = [
     icon: Shield,
     status: "Research",
     description:
-      "Modified Sliver C2 stager builder with Windows Defender evasion and two-port support, unlike the original single-port implementation.",
+      "Modified Sliver C2 stager builder with Windows Defender evasion and two-port support. Based on the original by Tyler Ramsbey.",
     features: [
       "Separate port for payload delivery",
       "Dedicated port for incoming shell connections",
@@ -112,10 +112,7 @@ const projects: Project[] = [
     ],
     technologies: ["Python", "Sliver C2", "Nim", "Windows", "Cross-compilation"],
     github: "https://github.com/masum-billah14/defender_bypass_with_sliver",
-    credit: {
-      name: "Tyler Ramsbey",
-      url: "https://github.com/TeneBrae93/defender_bypass_with_sliver",
-    },
+    originalUrl: "https://github.com/TeneBrae93/defender_bypass_with_sliver",
   },
 ];
 
@@ -178,31 +175,12 @@ export const ProjectsSection = () => {
               </div>
 
               {/* Description */}
-              <p
-                className={`text-sm text-foreground/80 flex-grow ${
-                  project.credit ? "mb-2" : "mb-4"
-                }`}
-              >
+              <p className="text-sm text-foreground/80 mb-4">
                 {project.description}
               </p>
 
-              {/* Credit */}
-              {project.credit && (
-                <p className="text-xs text-muted-foreground mb-4">
-                  Based on the original by{" "}
-                  <a
-                    href={project.credit.url}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="text-primary hover:underline"
-                  >
-                    {project.credit.name}
-                  </a>
-                </p>
-              )}
-
               {/* Features */}
-              <div className="mb-4">
+              <div className="mb-4 flex-grow">
                 <ul className="space-y-1">
                   {project.features.map((feature) => (
                     <li
@@ -240,6 +218,17 @@ export const ProjectsSection = () => {
                     Source
                   </a>
                 </Button>
+                {project.originalUrl && (
+                  <Button variant="ghost" size="sm" asChild>
+                    <a
+                      href={project.originalUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      Original
+                    </a>
+                  </Button>
+                )}
               </div>
             </div>
           ))}
