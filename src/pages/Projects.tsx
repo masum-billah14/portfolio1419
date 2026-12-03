@@ -101,7 +101,7 @@ const projects: Project[] = [
     title: "Evasion Script",
     type: "Red Team / Evasion",
     icon: Shield,
-    status: "Research",
+    status: "Active",
     description:
       "Modified Sliver C2 stager builder with Windows Defender evasion and two-port support. Based on the original by Tyler Ramsbey.",
     features: [
