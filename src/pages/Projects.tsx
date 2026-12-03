@@ -86,7 +86,7 @@ const projects = [
   },
   
 {
-  title: "Defender Bypass with Sliver",
+  title: "Evasion Script",
   type: "Red Team / Evasion",
   icon: Shield,
   status: "Research",
