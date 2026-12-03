@@ -110,7 +110,7 @@ const projects: Project[] = [
       "Configurable multi-port support",
       "Sliver C2 framework integration",
     ],
-    technologies: ["Python", "Sliver C2", "Nim", "Windows", "Cross-compilation"],
+    technologies: ["Python", "Sliver C2", "Cross-compilation"],
     github: "https://github.com/masum-billah14/defender_bypass_with_sliver",
     originalUrl: "https://github.com/TeneBrae93/defender_bypass_with_sliver",
   },
@@ -219,12 +219,13 @@ export const ProjectsSection = () => {
                   </a>
                 </Button>
                 {project.originalUrl && (
-                  <Button variant="ghost" size="sm" asChild>
+                  <Button variant="outline" size="sm" asChild>
                     <a
                       href={project.originalUrl}
                       target="_blank"
                       rel="noopener noreferrer"
                     >
+                      <Github className="w-4 h-4 mr-1" />
                       Original
                     </a>
                   </Button>
