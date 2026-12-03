@@ -84,7 +84,7 @@ const projects = [
     technologies: ["Bash", "ffuf", "gobuster", "nmap"],
     github: "https://github.com/masum-billah14/CTFSCRIPTS",
   },
-  
+
 {
   title: "Defender Bypass with Sliver",
   type: "Red Team / Evasion",
@@ -155,7 +155,7 @@ export const ProjectsSection = () => {
             </div>
 
             {/* Projects Grid */}
-            <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+            <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6 items-stretch">
               {projects.map((project, index) => (
                 <div
                   key={project.title}
@@ -185,7 +185,7 @@ export const ProjectsSection = () => {
                   </div>
 
                   {/* Description */}
-                  <p className="text-sm text-foreground/80 mb-4 flex-grow">
+                  <p className="text-sm text-foreground/80 mb-4">
                     {project.description}
                   </p>
 
