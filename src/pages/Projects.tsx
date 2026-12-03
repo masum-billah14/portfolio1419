@@ -155,7 +155,7 @@ export const ProjectsSection = () => {
             </div>
 
             {/* Projects Grid */}
-            <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6 items-stretch">
+            <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6 items-start">
               {projects.map((project, index) => (
                 <div
                   key={project.title}
