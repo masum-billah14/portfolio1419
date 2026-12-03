@@ -19,6 +19,7 @@ const socialLinks = [
   { name: "LinkedIn", icon: Linkedin, url: "https://www.linkedin.com/in/masum-billah1419/", handle: "masum-billah1419" },
   { name: "Email", icon: Mail, url: "mailto:masumcse1419@gmail.com", handle: "masumcse1419@gmail.com" },
   { name: "HackTheBox", icon: Shield, url: "https://app.hackthebox.com/users/2163292", handle: "masum1914" },
+  { name: "TryHackMe", icon: Shield, url: "https://tryhackme.com/p/msj1419?utm_campaign=social_share&utm_medium=social&utm_content=profile&cardVersion=fb427f67a74a&utm_source=copy&share_date=2026-12-03&sharerId=686c9709e7424ce89e95e93b", handle: "msj1914" },
 ];
 
 export const ContactSection = () => {
