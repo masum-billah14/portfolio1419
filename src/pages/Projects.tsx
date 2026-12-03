@@ -84,6 +84,46 @@ const projects = [
     technologies: ["Bash", "ffuf", "gobuster", "nmap"],
     github: "https://github.com/masum-billah14/CTFSCRIPTS",
   },
+  
+{
+  title: "Defender Bypass with Sliver",
+  type: "Red Team / Evasion",
+  icon: Shield,
+  status: "Research",
+  description: (
+    <>
+      Modified Sliver C2 stager builder with Windows Defender evasion
+      and two-port support: one for payload delivery and another for
+      incoming shell connections, unlike the original single-port
+      implementation by{" "}
+      <a
+        href="https://github.com/TeneBrae93/defender_bypass_with_sliver"
+        target="_blank"
+        rel="noopener noreferrer"
+        className="text-primary hover:underline"
+      >
+        Tyler Ramsbey
+      </a>.
+    </>
+  ),
+  features: [
+    "Separate port for payload delivery",
+    "Dedicated port for incoming shell connections",
+    "Configurable multi-port support",
+    "Linux-to-Windows cross-compilation",
+    "Sliver C2 framework integration",
+    "Nim-based Windows stager generation",
+  ],
+  technologies: [
+    "Python",
+    "Sliver C2",
+    "Nim",
+    "Windows",
+    "Cross-compilation",
+  ],
+  github:
+    "https://github.com/masum-billah14/defender_bypass_with_sliver",
+},
 ];
 
 const getStatusClass = (status: string) => {
