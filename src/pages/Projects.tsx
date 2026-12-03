@@ -84,7 +84,7 @@ const projects = [
     technologies: ["Bash", "ffuf", "gobuster", "nmap"],
     github: "https://github.com/masum-billah14/CTFSCRIPTS",
   },
-
+  
 {
   title: "Defender Bypass with Sliver",
   type: "Red Team / Evasion",
@@ -93,8 +93,7 @@ const projects = [
   description: (
     <>
       Modified Sliver C2 stager builder with Windows Defender evasion
-      and two-port support: one for payload delivery and another for
-      incoming shell connections, unlike the original single-port
+      and two-port support, unlike the original single-port
       implementation by{" "}
       <a
         href="https://github.com/TeneBrae93/defender_bypass_with_sliver"
@@ -110,9 +109,7 @@ const projects = [
     "Separate port for payload delivery",
     "Dedicated port for incoming shell connections",
     "Configurable multi-port support",
-    "Linux-to-Windows cross-compilation",
     "Sliver C2 framework integration",
-    "Nim-based Windows stager generation",
   ],
   technologies: [
     "Python",
@@ -155,7 +152,7 @@ export const ProjectsSection = () => {
             </div>
 
             {/* Projects Grid */}
-            <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6 items-start">
+            <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
               {projects.map((project, index) => (
                 <div
                   key={project.title}
@@ -185,7 +182,7 @@ export const ProjectsSection = () => {
                   </div>
 
                   {/* Description */}
-                  <p className="text-sm text-foreground/80 mb-4">
+                  <p className="text-sm text-foreground/80 mb-4 flex-grow">
                     {project.description}
                   </p>
 
